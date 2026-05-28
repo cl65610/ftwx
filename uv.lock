@@ -549,7 +549,7 @@ name = "eccodeslib"
 version = "2.47.1.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "eckitlib" },
+    { name = "eckitlib", marker = "sys_platform != 'win32'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/de/05/0ea21be07c9033b1e9cb1b2b20f1d99ab84df7189845cf53989b6b6c2ffc/eccodeslib-2.47.1.20-cp311-cp311-macosx_13_0_arm64.whl", hash = "sha256:6e60bb5aec2922f89a967799c8a6080ea5cd8590b9652c071197590cf3979b49", size = 8904210, upload-time = "2026-05-27T12:17:25.653Z" },
@@ -672,7 +672,7 @@ wheels = [
 [[package]]
 name = "ftwx"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "accelerate" },
     { name = "herbie-data" },
