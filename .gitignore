@@ -5,9 +5,11 @@ __pycache__/
 .venv/
 dist/
 
-# Data (can be large / re-downloadable)
-data/raw/
-data/processed/
+# Data (can be large / re-downloadable — keep the directories, ignore the contents)
+data/raw/*
+!data/raw/.keep
+data/processed/*
+!data/processed/.keep
 
 # Experiment outputs and model checkpoints
 /experiments/
