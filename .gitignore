@@ -10,7 +10,7 @@ data/raw/
 data/processed/
 
 # Experiment outputs and model checkpoints
-experiments/
+/experiments/
 
 # Notebooks
 .ipynb_checkpoints/
