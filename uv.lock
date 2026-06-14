@@ -675,6 +675,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "accelerate" },
+    { name = "cfgrib" },
     { name = "herbie-data" },
     { name = "huggingface-hub" },
     { name = "matplotlib" },
@@ -683,6 +684,7 @@ dependencies = [
     { name = "peft" },
     { name = "pyproj" },
     { name = "pyyaml" },
+    { name = "requests" },
     { name = "scipy" },
     { name = "torch" },
     { name = "tqdm" },
@@ -700,6 +702,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "accelerate", specifier = ">=0.29.0" },
+    { name = "cfgrib", specifier = ">=0.9.10" },
     { name = "herbie-data", specifier = ">=2024.3.0" },
     { name = "huggingface-hub", specifier = ">=0.22.0" },
     { name = "matplotlib", specifier = ">=3.8.0" },
@@ -710,6 +713,7 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = ">=5.0.0" },
     { name = "pyyaml", specifier = ">=6.0" },
+    { name = "requests", specifier = ">=2.31.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.4.0" },
     { name = "scipy", specifier = ">=1.13.0" },
     { name = "torch", specifier = ">=2.3.0" },
