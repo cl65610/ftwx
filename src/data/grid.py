@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import numpy as np
 
-DMV_LON_MIN = -80.5
+DMV_LON_MIN = -84.0
 DMV_LAT_MIN = 36.5
 DMV_LON_MAX = -74.5
 DMV_LAT_MAX = 40.5
